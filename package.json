@@ -1,15 +1,24 @@
 {
-  "name": "backend",
+  "name": "backend-basic-project",
   "version": "1.0.0",
   "description": "",
-  "license": "ISC",
-  "author": "tvr",
-  "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon src/index.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "devDependencies": {
-    "nodemon": "^3.1.11"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheVivekRajput002/backend-basic-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TheVivekRajput002/backend-basic-project/issues"
+  },
+  "homepage": "https://github.com/TheVivekRajput002/backend-basic-project#readme",
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
